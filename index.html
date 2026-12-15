@@ -134,49 +134,41 @@
       </div>
     </section>
 
-    <!-- ============ 3. RESEARCH: Emotional Resonance Engine ============
-         Papers are unpublished: each tree node shows only its topic and status.
-         To change a status, edit the <span class="status ..."> text.
+    <!-- ============ 3. RESEARCH ============
+         Papers are unpublished (except REBF): only topics, statuses and results are shown.
          Status classes: status--prep (amber), status--planned (grey), status--done (green). -->
     <section class="section" id="research" aria-labelledby="research-h">
       <h2 id="research-h" class="section__title reveal">Research</h2>
-      <p class="section__lede reveal">One framework and three companion projects. All papers are unpublished.<br>
+      <p class="section__lede reveal">One principle, one framework for artificial systems, and two prototypes that test parts of it. The AI papers are unpublished.<br>
         <span class="small">Ideas and results are shared here; full methods appear when each paper is published.</span></p>
 
-      <div class="tree reveal" data-tree>
-        <svg class="tree__lines" aria-hidden="true" focusable="false"></svg>
+      <!-- RESEARCH LINE: principle → framework → prototypes, plus the separate physics preprint -->
+      <ol class="rline plain reveal" aria-label="How the research fits together">
+        <li class="rline__step glass"><span class="rline__kind">Principle</span><a href="#alphapraxis"><strong>Alphapraxis</strong></a></li>
+        <li class="rline__step glass"><span class="rline__kind">Framework for artificial systems</span><a href="#ere"><strong>ERE</strong></a></li>
+        <li class="rline__step glass"><span class="rline__kind">Prototypes testing parts of it</span><span><a href="#proto-sage"><strong>Sage</strong></a> and <a href="#proto-nyrel"><strong>Nyrel</strong></a></span></li>
+      </ol>
+      <p class="rline__plus reveal">Plus <a href="#physics"><strong>REBF</strong></a>, a published physics preprint <span class="nw">(DOI <a href="https://doi.org/10.5281/zenodo.24020607" rel="noopener">10.5281/zenodo.24020607</a>)</span></p>
 
-        <div class="node node--root glass" data-node="root">
-          <span class="node__kind">Framework paper</span>
-          <h3 class="node__title">Emotional Resonance Engine</h3>
-          <p class="node__topic">How an artificial system could come to recognise itself through its own actions</p>
-          <span class="status status--prep">In preparation</span>
-        </div>
-
-        <ul class="tree__children" aria-label="Companion projects">
-          <li class="node node--child glass" data-node="0">
-            <span class="node__kind">Companion</span>
-            <h3 class="node__title">Sage</h3>
-            <p class="node__topic">Virtual, no-LLM prototype of the core network</p>
-            <span class="status status--prep">In preparation</span>
-          </li>
-          <li class="node node--child glass" data-node="1">
-            <span class="node__kind">Companion</span>
-            <h3 class="node__title">Nyrel</h3>
-            <p class="node__topic">Voice prototype of the emotion substrate: functional emotional continuity, not consciousness</p>
-            <span class="status status--prep">In preparation</span>
-          </li>
-          <li class="node node--child glass" data-node="2">
-            <span class="node__kind">Companion</span>
-            <h3 class="node__title">Ether</h3>
-            <p class="node__topic">Embodiment requirements</p>
-            <span class="status status--planned">Planned</span>
-          </li>
+      <!-- LEAD PROJECT: Alphapraxis (only the high-level text the author approved) -->
+      <article class="glass card lead reveal" id="alphapraxis" aria-labelledby="alpha-h">
+        <span class="eyebrow">Lead project · hypothesis paper</span>
+        <header class="card__head">
+          <h3 id="alpha-h">Alphapraxis</h3>
+          <span class="status status--prep">In preparation · preprint planned</span>
+        </header>
+        <p class="lead__sub">Consciousness and the depth of the self.</p>
+        <p>One mechanism (observation, memory and emotion over time) for how bright consciousness is and how deep the self goes.</p>
+        <ul class="arch arch--3">
+          <li><strong>Locked first</strong><span>Definitions and scoring rules</span></li>
+          <li><strong>Then tested</strong><span>Against published evidence on 46 systems, from humans to bacteria, plants and AI</span></li>
+          <li><strong>Every claim</strong><span>States how it could be proven wrong</span></li>
         </ul>
-      </div>
+        <p class="note">It is unpublished and not peer-reviewed.</p>
+      </article>
 
-      <!-- Explanation panel for the framework -->
-      <div class="glass card panel reveal">
+      <!-- ERE: framework for artificial systems -->
+      <div class="glass card panel reveal" id="ere">
         <!-- ILLUSTRATION: Emotional Resonance Engine placeholder (pages only; shows nothing about the paper's content) -->
         <figure class="ere-fig">
 <svg class="ere-svg" viewBox="0 0 360 250" role="img" aria-label="Abstract illustration of a stack of pages with one line still being written. It stands for a paper in progress and shows nothing about the paper's content.">
@@ -197,11 +189,12 @@
 <rect class="ere-caret" x="197" y="158" width="2.5" height="13" rx="1.2"/>
 </g>
 </svg>
-          <figcaption><span class="status status--prep">Version 1 · coming soon</span></figcaption>
+          <figcaption><span class="status status--prep">Version 1 · December 2026</span></figcaption>
         </figure>
 
         <div class="panel__intro">
-          <span class="eyebrow">About the framework</span>
+          <span class="eyebrow">Framework for artificial systems</span>
+          <h3 class="panel__title">Emotional Resonance Engine (ERE)</h3>
           <p>A framework paper on how an artificial system could come to recognise itself through its own actions.</p>
           <p class="note">It does not claim to have built a conscious machine. It is unpublished and not peer-reviewed.</p>
         </div>
@@ -213,10 +206,10 @@
             <li><strong>Grounded in</strong><span>Developmental and agency research</span></li>
             <li><strong>Includes</strong><span>A falsifiability section</span></li>
           </ul>
-          <p class="panel__next">Version 1 is coming soon, as a preprint on Zenodo.</p>
+          <p class="panel__next">Version 1 releasing December 2026, as a preprint on Zenodo.</p>
         </div>
 
-        <p class="panel__foot">Each companion project stands alone with its own results.</p>
+        <p class="panel__foot">Sage and Nyrel test parts of it; each stands alone with its own results.</p>
       </div>
     </section>
 
@@ -228,7 +221,7 @@
           <span class="goal__num" aria-hidden="true">01</span>
           <h3>Emotional Resonance Engine</h3>
           <p>The framework above: how an artificial system could come to recognise itself through its own actions.</p>
-          <span class="status status--prep">Version 1 coming soon · preprint on Zenodo</span>
+          <span class="status status--prep">Version 1 releasing December 2026</span>
         </li>
         <li class="glass card goal reveal">
           <span class="goal__num" aria-hidden="true">02</span>
@@ -255,7 +248,7 @@
         <article class="glass card proto reveal" id="proto-sage">
           <header class="card__head">
             <h3>Sage</h3>
-            <span class="tag tag--soon">Demos coming December 2026</span>
+            <span class="tag">Demo repo public</span>
           </header>
           <p>A no-LLM artificial-life network of threads and junction points where vibrations travel and points fire, with a short list of hand-designed rules.</p>
           <dl class="facts">
@@ -275,11 +268,13 @@
 <figcaption>Pre-registered, 243 runs: as the network grows, structure alone loses the edge.</figcaption>
 <p class="sage-alive" aria-hidden="true"><span>Stage 2a · self-adjusting points · stayed alive</span><strong>387/387</strong></p></figure>
           <dl class="facts">
-            <div><dt>Now</dt><dd><span class="status status--planned">Planned</span> Next: Stage 3.</dd></div>
+            <div><dt>Now</dt><dd><span class="status status--prep">In progress</span> Stage 3.</dd></div>
           </dl>
           <div class="card__links">
-            <!-- <a class="btn btn--sm" href="PASTE-DEMO-VIDEO-URL" rel="noopener">Watch demo</a> -->
-            <!-- <a class="btn btn--sm" href="PASTE-REPO-URL" rel="noopener">Code</a> -->
+            <a class="btn btn--sm" href="https://github.com/Naveenkumar1728/sage-alife" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+              Demo repo on GitHub
+            </a>
           </div>
         </article>
 
@@ -315,7 +310,7 @@
             <figcaption>Repetition beat her pretraining in the first test. The 125-hour follow-up fell short of the bar.</figcaption>
           </figure>
           <dl class="facts">
-            <div><dt>Now</dt><dd><span class="status status--planned">Planned</span> Next pre-registered test: December 2026.</dd></div>
+            <div><dt>Now</dt><dd><span class="status status--prep">In preparation</span> Nyrel paper.</dd></div>
           </dl>
           <div class="card__links">
             <!-- <a class="btn btn--sm" href="PASTE-DEMO-VIDEO-URL" rel="noopener">Watch demo</a> -->
@@ -370,7 +365,6 @@
           <li><strong>Applied to real LIGO/Virgo/KAGRA data:</strong> graviton counts for 81 events in the public GWTC-4.0 catalog (10<sup>77</sup> to 5×10<sup>78</sup> each), confirming every detected signal is deeply classical.</li>
           <li><strong>Honest negative result:</strong> the proposed catalog check turned out to be circular on current public data, and the paper says so.</li>
           <li><strong>Fully reproducible:</strong> code and data included.</li>
-          <li><strong>Origin:</strong> it grew out of my first paper, the Theory of Singular Displacement.</li>
         </ul>
 
         <div class="next">
@@ -411,7 +405,7 @@
     <!-- ============ 8. HOW I USE AI ============ -->
     <section class="section section--tight" id="ai" aria-labelledby="ai-h">
       <h2 id="ai-h" class="section__title reveal">How I use AI</h2>
-      <p class="glass card callout reveal">I originate the ideas, set the questions and design the experiments, and make every decision. AI tools (such as Claude) do much of the coding, math and drafting under my direction, and I learn the material as I go.</p>
+      <p class="glass card callout reveal">I design the systems and run every experiment; an AI coding assistant writes code under my direction. No claim of machine consciousness.</p>
     </section>
 
     <!-- ============ 9. CONTACT ============ -->
@@ -436,7 +430,7 @@
   </main>
 
   <footer class="footer">
-    <p>© 2026 Naveen Kumar Palani · <span>Last updated November 2026</span></p>
+    <p>© 2026 Naveen Kumar Palani · <span>Last updated December 2026</span></p>
   </footer>
 </body>
 </html>
