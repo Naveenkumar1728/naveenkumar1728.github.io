@@ -524,11 +524,11 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); }
 
 /* Alphapraxis: the thread */
 html:not(.js) .alpha-fig { display: none; }
-.alpha-canvas { display: block; width: 100%; height: 190px; }
+.alpha-canvas { display: block; width: 100%; height: 300px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 86%, transparent); }
 .alpha-foot { display: grid; gap: 12px; justify-items: start; margin-top: 12px; }
 .alpha-foot figcaption { margin-top: 0; }
 @media (min-width: 760px) {
-  .alpha-canvas { height: 310px; }
+  .alpha-canvas { height: 430px; }
   .alpha-foot { grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; }
 }
 
