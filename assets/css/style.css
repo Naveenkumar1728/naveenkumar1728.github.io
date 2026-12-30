@@ -532,6 +532,13 @@ html:not(.js) .alpha-fig { display: none; }
   .alpha-foot { grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; }
 }
 
+h4.viz__title { margin-top: 0; }
+.life-fig { margin-top: 18px; }
+.life-link { display: block; overflow: hidden; border-radius: 12px; background: #0c1230; }
+.life-link img { display: block; width: 100%; height: auto; transition: transform 0.5s ease; }
+.life-link:hover img { transform: scale(1.015); }
+@media (prefers-reduced-motion: reduce) { .life-link img { transition: none; } .life-link:hover img { transform: none; } }
+
 /* Sage: the shrinking edge */
 .sage-webs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; align-items: end; }
 .sage-web { display: grid; justify-items: center; gap: 2px; text-align: center; }
